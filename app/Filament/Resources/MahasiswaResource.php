@@ -114,10 +114,15 @@ class MahasiswaResource extends Resource
                     ->searchable(),
             ])
             ->filters([
-                SelectFilter::make('prodi')
+                // SelectFilter::make('prodi')
+                // ->options([
+                //     'D4 Manajemen Informatika'=> 'D4 Manajemen Informatika',
+                //     'D3 Manajemen Informatika'=> 'D3 Manajemen Informatika',
+                // ]),
+                SelectFilter::make('kelas')
                 ->options([
-                    'D4 Manajemen Informatika'=> 'D4 Manajemen Informatika',
-                    'D3 Manajemen Informatika'=> 'D3 Manajemen Informatika',
+                    'MIA'=>'MIA',
+                    'MIB'=>'MIB',
                 ]),
                 
             ])
